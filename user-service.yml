@@ -1,0 +1,20 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: user-service
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/lms_user
+    username: postgres
+    password: postgres
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+# JWT Configuration
+jwt:
+  secret: your-secret-key-min-256-bits-long-for-security
+  expiration: 86400000  # 24 heures
